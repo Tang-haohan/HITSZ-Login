@@ -25,12 +25,14 @@ HITSZ 无头登录脚本，基于 Python 编写，支持学号密码登录与二
 
 ```bash
 python hitsz-login.py
+```
 
 ###  2.账号密码登录
 使用学号和二维码进行登录：
 
 ```bash
 python hitsz-login.py --qr
+```
 
 ## 无需安装额外依赖
 
